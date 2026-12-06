@@ -64,10 +64,8 @@ function RandomNumber() {
 
       <h2>Random Number Generator</h2>
 
-      <h1>
-        {number === null
-          ? "No number generated yet"
-          : number}
+      <h1 className="random-display">
+        {number === null ? "No number generated yet" : number}
       </h1>
 
       <button onClick={generateNumber}>
